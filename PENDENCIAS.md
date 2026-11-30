@@ -68,9 +68,9 @@ indicação. Ao resolver um item, marque-o, atualize o YAML correspondente (com 
 
 ## Pesquisa: métodos e ferramentas
 
-- [ ] "Incluir as siglas do OpenFOAM, OpenPNM e Reaktoro": entraram os nomes por extenso
+- [ ] "Incluir as siglas do OpenFOAM e OpenPNM": entraram os nomes por extenso
       (OpenFOAM = Open Source Field Operation and Manipulation; OpenPNM = Open Pore Network
-      Modeling; Reaktoro não é sigla) e os links. Se a ideia era pôr os **logos**, é preciso
+      Modeling) e os links (o Reaktoro saiu do site em 30/11/2026). Se a ideia era pôr os **logos**, é preciso
       conferir antes a política de marca de cada projeto: a do OpenFOAM® restringe o uso.
 
 ## Artigos publicados (`bib/ltfd.bib`)

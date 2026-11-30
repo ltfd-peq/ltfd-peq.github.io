@@ -27,10 +27,6 @@ ferramentas:
     descricao: Pacote de código aberto em Python para a modelagem de meios porosos por redes de poros.
     links:
       - {texto: openpnm.org, url: "https://openpnm.org/"}
-  - nome: Reaktoro
-    descricao: Plataforma de código aberto para a modelagem de sistemas quimicamente reativos, como as reações geoquímicas.
-    links:
-      - {texto: reaktoro.org, url: "https://reaktoro.org/"}
 metodos:
   - Códigos próprios
   - Método dos volumes finitos

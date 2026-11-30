@@ -3,6 +3,11 @@
 Registro de mudanças de tema, menus, dados e domínio (PLANO §11.5). Conteúdo do dia a dia
 não entra aqui: ele fica no histórico do Git.
 
+## 0.3.2 — 30/11/2026 — Retirada do Reaktoro
+
+- O Reaktoro sai do site: página inicial, Sobre, Infraestrutura, métodos e ferramentas e a
+  linha de escoamento reativo em reservatórios.
+
 ## 0.3.1 — 08/11/2026 — 3ª rodada de revisão (`TO_DO`)
 
 - Textos novos: frase da página inicial, abertura de Pesquisa e áreas em Sobre (Engenharias
